@@ -1,7 +1,6 @@
 # Satu URL per baris, baris # adalah komen
 https://raw.githubusercontent.com/AqFad2811/epg/refs/heads/main/astro.xml
-https://raw.githubusercontent.com/AqFad2811/epg/refs/heads/main/sooka.xml
-# https://raw.githubusercontent.com/AqFad2811/epg/refs/heads/main/singapore.xml
-# https://raw.githubusercontent.com/AqFad2811/epg/refs/heads/main/rtmklik.xml
-# https://raw.githubusercontent.com/AqFad2811/epg/refs/heads/main/indonesia.xml
-# https://raw.githubusercontent.com/AqFad2811/epg/refs/heads/main/unifitv.xml
+https://raw.githubusercontent.com/AqFad2811/epg/refs/heads/main/sooka.xml https://raw.githubusercontent.com/AqFad2811/epg/refs/heads/main/singapore.xml
+https://raw.githubusercontent.com/AqFad2811/epg/refs/heads/main/rtmklik.xml
+https://raw.githubusercontent.com/AqFad2811/epg/refs/heads/main/indonesia.xml
+https://raw.githubusercontent.com/AqFad2811/epg/refs/heads/main/unifitv.xml

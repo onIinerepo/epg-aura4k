@@ -1,6 +1,6 @@
 # Auto-generated dari playlist.m3u
-# Total channel: 1713
-# 1713 tvg-id (deduped)
+# Total channel: 1715
+# 1715 tvg-id (deduped)
 
 0000
 00000
@@ -981,7 +981,7 @@ ANTV.id
 AXN.HD.id
 AXN.id
 Action Hollywood Movies
-Action Hollywood Movies.sg
+ActionHollywoodMovies.sg
 Adithya
 AjwaTV.id
 AlJazeeraEnglish
@@ -995,6 +995,7 @@ Amazon.US.MiramaxMovieChannel
 AnimalPlanet.id
 Animax
 Animax.id
+Animax.sg
 AnimaxAsia.id
 Aniplus
 Apetito
@@ -1088,10 +1089,9 @@ CGTN (中國環球電視網)記錄頻道
 CGTN.id
 CGTNDocumentary
 CGTNDocumentary.id
-CINEMAX (HD).sg
 CNA
-CNA (HD).sg
 CNA.id
+CNA.sg
 CNBCAsia
 CNBCAsia.id
 CNN
@@ -1106,8 +1106,8 @@ CelebritiesTV.id
 CelestialMovies
 CelestialMovies.id
 Cg Hitsnow.ph
-Ch 5
-Ch 8
+Ch 8.sg
+Ch5.sg
 ChampionsFight.id
 ChampionsGolf1.id
 ChampionsGolf2.id
@@ -1122,6 +1122,7 @@ Channel U
 Cineedge.id
 CinemaWorld.id
 Cinemax.id
+Cinemax.sg
 CinemaxHD.sg
 Citra.Drama.id
 CitraDrama.id
@@ -1198,15 +1199,15 @@ GarudaTV.id
 Global Trekker
 GlobalTrekker.id
 GustoTV
-HBO Family (HD).sg
-HBO HD.sg
-HBO Hits (HD).sg
-HBO Signature (HD).sg
 HBO.id
+HBO.sg
 HBOFamily.id
+HBOFamily.sg
 HBOFamilyHD.sg
 HBOHits.id
+HBOHits.sg
 HBOSignature.id
+HBOSignature.sg
 HGTV
 HGTV.id
 HISTORY_HIT_CHANNEL
@@ -1257,9 +1258,9 @@ Kelantan FM
 KidsTV.id
 KompasTV.id
 LITE
-LIVE 1.sg
-LIVE 2.sg
-LIVE 6.sg
+LIVE1.sg
+LIVE2.sg
+LIVE6.sg
 LOVE_NATURE
 Labuan FM
 Langkawi FM
@@ -1311,13 +1312,10 @@ NHKWorldJapan.id
 NHKWorldPremium
 NHKWorldPremium.id
 NOW 70s
-NOW 70s.sg
 NOW 80s
-NOW 80s.sg
 NOW 90s.sg
 NOW 90s00s
 NOW ROCK
-NOW Rock.sg
 Nasional FM
 Negeri FM
 NewsWorld
@@ -1362,9 +1360,9 @@ RCTI.id
 REAL_DISASTER_CHANNEL
 ROCK
 ROCK Action
-ROCK Action (HD).sg
 ROCK ENTERTAINMENT HD.ph
 ROCK Extreme
+ROCKAction.sg
 ROCKXStream
 ROCK綜藝娛樂
 ROMEDY.NOW.in
@@ -1433,9 +1431,9 @@ SunMusic
 SunNews
 SunTV
 Superrix.id
-Suria
+Suria.sg
 TASTEMADE
-TG Junior.sg
+TGJunior.sg
 THE_JACK_HANNA_CHANNEL
 TLC
 TLC.id
@@ -1470,6 +1468,9 @@ TVS
 Tap.Edge.ph
 Tawau FM
 Terengganu FM
+ThatS70s.sg
+ThatS80s.sg
+ThatSRock.sg
 Thrill
 Thrill.id
 Trans7.id
@@ -1481,6 +1482,7 @@ Uniques.id
 UnsolvedMysteries.us@US
 VFM
 Vasantham
+Vasantham.sg
 VisionPrime.id
 ViuTV
 ViuTVsix

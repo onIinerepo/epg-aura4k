@@ -1,6 +1,6 @@
 # Auto-generated dari playlist.m3u
-# Total channel: 1715
-# 1715 tvg-id (deduped)
+# Total channel: 1733
+# 1733 tvg-id (deduped)
 
 0000
 00000
@@ -20,15 +20,8 @@
 118
 120
 121
-1219
 128
 141
-151
-1633
-1662
-1755
-180
-1961
 214.astro
 221.astro
 222.astro
@@ -63,11 +56,9 @@
 306.astro
 307b3b9ea321539b9688148fc97a8bfd
 308.astro
-3088
 311.astro
 322499
 322523
-3430
 393.astro
 395.astro
 40
@@ -79,10 +70,7 @@
 412
 413
 414
-417
-419
 42
-420
 429764
 45
 451
@@ -115,8 +103,6 @@
 472
 473
 474
-477
-478
 48
 49
 492860
@@ -128,9 +114,7 @@
 51c75f7bb6f26ba1cd00002f
 52
 521
-527
 53
-542
 5421f71da6af422839419cb3
 545943f1c9f133a519bbac92
 5459795fc9f133a519bc0bef
@@ -145,7 +129,6 @@
 56171fafada51f8004c4b40f
 561c5b0dada51f8004c4d855
 561d7d484dc7c8770484914a
-568
 569546031a619b8f07ce6e25
 580e87ff497c73ba2f321dd3
 5812b3a4249444e05d09cc46
@@ -860,10 +843,8 @@
 67d07b7b798df95b8e9484b5
 68
 681b196b896dcc617f8558fe
-682
 6835c2365195c2a60a0e52bb
 6835c3b25dcd940ee541b866
-684
 68487fb3f212bedacf5a53e3
 6850335b5965a2fd49f7e36d
 68509fe882d704acfc5bacd1
@@ -921,30 +902,19 @@
 706.astro
 707
 71
-710
 714.astro
 72
-723
-729
-731
 76
 77
 78
 79
 81
-817
 82
 824
 83
 84
-844
 85
-857
-877
 88
-897
-898
-899
 90
 93
 95
@@ -981,7 +951,7 @@ ANTV.id
 AXN.HD.id
 AXN.id
 Action Hollywood Movies
-ActionHollywoodMovies.sg
+Action Hollywood Movies.sg
 Adithya
 AjwaTV.id
 AlJazeeraEnglish
@@ -992,15 +962,16 @@ Amazon.US.AMC
 Amazon.US.BBCAmerica
 Amazon.US.IFC
 Amazon.US.MiramaxMovieChannel
+AmritaTV.in
 AnimalPlanet.id
+AnimalPlanetHD.in
 Animax
 Animax.id
-Animax.sg
-AnimaxAsia.id
 Aniplus
 Apetito
 Arirang TV
 Arirang.id
+AsianetHD.in
 Astro Golf Plus.my
 Astro30
 AstroAEC
@@ -1089,9 +1060,10 @@ CGTN (中國環球電視網)記錄頻道
 CGTN.id
 CGTNDocumentary
 CGTNDocumentary.id
+CINEMAX (HD).sg
 CNA
+CNA (HD).sg
 CNA.id
-CNA.sg
 CNBCAsia
 CNBCAsia.id
 CNN
@@ -1099,15 +1071,16 @@ CNNIndonesia.id
 COMBAT_WAR_CHANNEL
 CTIAsia
 CURIOSITY_NOW
-Cartoon.Network.in
 CartoonNetwork
+CartoonNetwork.in
+CartoonNetworkHDPlusHindi.in
 Cartoonito.id
 CelebritiesTV.id
 CelestialMovies
 CelestialMovies.id
 Cg Hitsnow.ph
-Ch 8.sg
-Ch5.sg
+Ch 5
+Ch 8
 ChampionsFight.id
 ChampionsGolf1.id
 ChampionsGolf2.id
@@ -1119,10 +1092,10 @@ ChampionsTV6.id
 Channel 5
 Channel 8
 Channel U
+Chithiram.in
 Cineedge.id
 CinemaWorld.id
 Cinemax.id
-Cinemax.sg
 CinemaxHD.sg
 Citra.Drama.id
 CitraDrama.id
@@ -1149,6 +1122,9 @@ DiscoveryAsia
 DiscoveryAsia.id
 DiscoveryChannel
 DiscoveryChannel.id
+DiscoveryHDHindi.in
+DiscoveryKidsHindi.in
+DiscoveryScience.in
 DramaHebat
 DramaHotpot
 DreamWorks.id
@@ -1196,18 +1172,23 @@ GVTV
 Galaxy.id
 GalaxyPremium.id
 GarudaTV.id
+GeminiComedy.in
+GeminiLife.in
+GeminiMoviesHD.in
+GeminiMusicHD.in
+GeminiTVHD.in
 Global Trekker
 GlobalTrekker.id
 GustoTV
+HBO Family (HD).sg
+HBO HD.sg
+HBO Hits (HD).sg
+HBO Signature (HD).sg
 HBO.id
-HBO.sg
 HBOFamily.id
-HBOFamily.sg
 HBOFamilyHD.sg
 HBOHits.id
-HBOHits.sg
 HBOSignature.id
-HBOSignature.sg
 HGTV
 HGTV.id
 HISTORY_HIT_CHANNEL
@@ -1231,19 +1212,22 @@ HitsMovies.id
 HitsNow.id
 Horee.id
 IMC.id
-ISAI.ARUVI.in
 ITV1
 Indosiar.id
+InvestigationDiscoveryHD.in
+Isaiaruvi.in
 J.MOVIE.in
 JAZZ
+JMovies.in
 JTV.id
 JakTV.id
 JawaPosTV.id
+JayaMax.in
+JayaTVHD.in
 Johor FM
 JomNgaji
 Jr
 K-Plus
-KALAIGNAR.CHITHIRAM.in
 KBS World.id
 KBSWorld
 KCM
@@ -1253,14 +1237,16 @@ KIX.HD.ph
 KIX.id
 KLFM
 KTV
+KairaliNews.in
+KairaliTV.in
 Kedah FM
 Kelantan FM
 KidsTV.id
 KompasTV.id
 LITE
-LIVE1.sg
-LIVE2.sg
-LIVE6.sg
+LIVE 1.sg
+LIVE 2.sg
+LIVE 6.sg
 LOVE_NATURE
 Labuan FM
 Langkawi FM
@@ -1269,6 +1255,7 @@ Lead
 Lifetime
 Lifetime.id
 Limbang FM
+Local.Dummy.us
 Local.Programming.Dummy.us
 Love Nature 4K
 LoveNature
@@ -1280,8 +1267,10 @@ MELODY
 MILITARY_HEROES
 MIX
 MN+.HD.in
+MN+.in
 MNCTV.id
 MNX.in
+MNXHD.in
 MODERN_INNOVATIONS_BY_HISTORY
 MODERN_MARVELS
 MOVIES.NOW.in
@@ -1290,6 +1279,7 @@ MYSTERIOUS_WORLDS
 MYTHBUSTERS
 Mangas.fr@SD
 MangoTV
+MazhavilManoramaHD.in
 MegaPix
 Melaka FM
 MentariTV.id
@@ -1301,6 +1291,7 @@ Moonbug
 Moonbug.id
 Movie.Dummy.us
 MovieSphere LG US_MOVSPLGUS_US
+MoviesNowHD.in
 MuslimTV.id
 Mutiara FM
 MyKidz.id
@@ -1312,10 +1303,13 @@ NHKWorldJapan.id
 NHKWorldPremium
 NHKWorldPremium.id
 NOW 70s
+NOW 70s.sg
 NOW 80s
+NOW 80s.sg
 NOW 90s.sg
 NOW 90s00s
 NOW ROCK
+NOW Rock.sg
 Nasional FM
 Negeri FM
 NewsWorld
@@ -1351,18 +1345,20 @@ Perlis FM
 PetClub
 PhoenixChineseChannel
 PhoenixInfoNews
+Pogo.in
 Pokemon
 PopC
 PremierLeagueTV.id
 PremierSports
+PublicMovies.in
 RAAGA
 RCTI.id
 REAL_DISASTER_CHANNEL
 ROCK
 ROCK Action
+ROCK Action (HD).sg
 ROCK ENTERTAINMENT HD.ph
 ROCK Extreme
-ROCKAction.sg
 ROCKXStream
 ROCK綜藝娛樂
 ROMEDY.NOW.in
@@ -1379,9 +1375,9 @@ RockAction.
 RockAction.id
 RockEntertainment.id
 Roll
+RomedyNow.in
 SCTV.id
 SINAR
-SIRIPOLI.in
 SONY.MAX.sg
 SONY_ONE_SHARK_TANK
 SPACE_BEYOND
@@ -1407,8 +1403,10 @@ Sandakan FM
 Sarawak FM
 Science is Amazing
 Selangor FM
+ShemarooTV.in
 Sibu FM
 SinpoTV.id
+Sirippoli.in
 Snap
 SoccerChannel.id
 SonyVizha
@@ -1427,13 +1425,17 @@ StudioUniversal.id
 Sukan RTM
 Sukan+
 SunLife
+SunLife.in
 SunMusic
+SunNeoHD.in
 SunNews
 SunTV
 Superrix.id
-Suria.sg
+Suria
+SuryaComedy.in
+SuryaMovies.in
 TASTEMADE
-TGJunior.sg
+TG Junior.sg
 THE_JACK_HANNA_CHANNEL
 TLC
 TLC.id
@@ -1468,9 +1470,6 @@ TVS
 Tap.Edge.ph
 Tawau FM
 Terengganu FM
-ThatS70s.sg
-ThatS80s.sg
-ThatSRock.sg
 Thrill
 Thrill.id
 Trans7.id
@@ -1482,7 +1481,7 @@ Uniques.id
 UnsolvedMysteries.us@US
 VFM
 Vasantham
-Vasantham.sg
+VendharTV.in
 VisionPrime.id
 ViuTV
 ViuTVsix
@@ -1503,8 +1502,27 @@ XU901100
 YRFMusic
 ZAYAN
 ZBioskop.id
+ZeeAction.in
+ZeeAnmolCinema.in
+ZeeAnmolCinema2.in
+ZeeBharat.in
+ZeeBiharJharkhand.in
+ZeeBollywood.in
+ZeeBusiness.in
 ZeeCinema
+ZeeCinemaHD.in
+ZeeCinemaluHD.in
+ZeeKannadaHD.in
+ZeeMarathiHD.in
+ZeePowerHD.in
+ZeeSarthak.in
+ZeeTV.in
 ZeeTamil
+ZeeTamilHD.in
+ZeeTeluguHD.in
+ZeeThiraiHD.in
+ZeeZestHD.in
+Zing.in
 ZooMoo
 ZooMoo.id
 allchewedup_amg00497c33_us

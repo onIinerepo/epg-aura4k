@@ -1,6 +1,6 @@
 # Auto-generated dari playlist.m3u
-# Total channel: 1747
-# 1747 tvg-id (deduped)
+# Total channel: 1740
+# 1740 tvg-id (deduped)
 
 0000
 00000
@@ -59,10 +59,6 @@
 311.astro
 322499
 322523
-35.Sooka
-36.Sooka
-37.Sooka
-38.Sooka
 393.astro
 395.astro
 40
@@ -70,18 +66,13 @@
 402
 403
 405
-41.Sooka
 411
 412
 413
 414
 42
-42.Sooka
 429764
-43.Sooka
-44.Sooka
 45
-45.Sooka
 451
 453
 454
@@ -113,7 +104,6 @@
 473
 474
 48
-48.Sooka
 49
 49.Sooka
 492860
@@ -126,7 +116,6 @@
 52
 521
 53
-54.Sooka
 5421f71da6af422839419cb3
 545943f1c9f133a519bbac92
 5459795fc9f133a519bc0bef
@@ -139,13 +128,10 @@
 55b179af994403942f3061d6
 55b285cd2665de274553d66f
 56
-56.Sooka
 56171fafada51f8004c4b40f
 561c5b0dada51f8004c4d855
 561d7d484dc7c8770484914a
 569546031a619b8f07ce6e25
-57.Sooka
-58.Sooka
 580e87ff497c73ba2f321dd3
 5812b3a4249444e05d09cc46
 5812bcc8237a6ff45d16c407
@@ -364,7 +350,6 @@
 62fb9ade112ca70007d8441d
 62fb9c4539183b00076a3875
 63
-63.Sooka
 630f1e6073bd1800082107f0
 6310cbee5a8ad300070fdb7c
 632b619c8d2a6c0007ff534e
@@ -927,7 +912,6 @@
 79
 81
 82
-82.Sooka
 824
 83
 84
@@ -1174,6 +1158,7 @@ FW774290
 Fancode1
 Fancode2
 FashionBox
+FashionTV
 FashionTV.id
 FilemMantap
 Fitrah
@@ -1229,6 +1214,7 @@ Hits.id
 HitsMovies.id
 HitsNow.id
 Horee.id
+HorseAndCountry
 IMC.id
 ITV1
 Indosiar.id
@@ -1243,6 +1229,7 @@ JawaPosTV.id
 JayaMax.in
 JayaTVHD.in
 Johor FM
+JomNgaji
 Jr
 K-Plus
 KBS World.id
@@ -1267,6 +1254,7 @@ LIVE6.sg
 LOVE_NATURE
 Labuan FM
 Langkawi FM
+LawakSentral
 Lead
 Lifetime
 Lifetime.id
@@ -1489,6 +1477,7 @@ Thrill
 Thrill.id
 Trans7.id
 TransTV.id
+Travel&Taste
 TravelandTaste
 UPandaTV
 US: DISNEY JR EAST
@@ -1504,6 +1493,9 @@ W-Sport
 WAI FM
 Wai FM
 WarnerTV.id
+WeDoTMovies
+WeDoTVAmor
+WeDoTVBigStories
 WeDoTVSports
 XU054446
 XU132409
@@ -1514,6 +1506,7 @@ XU572810
 XU580950
 XU614863
 XU901100
+YRFMusic
 ZAYAN
 ZBioskop.id
 ZeeAction.in

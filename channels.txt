@@ -1,6 +1,6 @@
 # Auto-generated dari playlist.m3u
-# Total channel: 1733
-# 1733 tvg-id (deduped)
+# Total channel: 1747
+# 1747 tvg-id (deduped)
 
 0000
 00000
@@ -59,6 +59,10 @@
 311.astro
 322499
 322523
+35.Sooka
+36.Sooka
+37.Sooka
+38.Sooka
 393.astro
 395.astro
 40
@@ -66,13 +70,18 @@
 402
 403
 405
+41.Sooka
 411
 412
 413
 414
 42
+42.Sooka
 429764
+43.Sooka
+44.Sooka
 45
+45.Sooka
 451
 453
 454
@@ -104,7 +113,9 @@
 473
 474
 48
+48.Sooka
 49
+49.Sooka
 492860
 492905
 500524
@@ -115,21 +126,26 @@
 52
 521
 53
+54.Sooka
 5421f71da6af422839419cb3
 545943f1c9f133a519bbac92
 5459795fc9f133a519bc0bef
 54ff7ba69222cb1c2624c584
 55
+55.Sooka
 550
 553
 554158e864526b29254ff105
 55b179af994403942f3061d6
 55b285cd2665de274553d66f
 56
+56.Sooka
 56171fafada51f8004c4b40f
 561c5b0dada51f8004c4d855
 561d7d484dc7c8770484914a
 569546031a619b8f07ce6e25
+57.Sooka
+58.Sooka
 580e87ff497c73ba2f321dd3
 5812b3a4249444e05d09cc46
 5812bcc8237a6ff45d16c407
@@ -348,6 +364,7 @@
 62fb9ade112ca70007d8441d
 62fb9c4539183b00076a3875
 63
+63.Sooka
 630f1e6073bd1800082107f0
 6310cbee5a8ad300070fdb7c
 632b619c8d2a6c0007ff534e
@@ -910,6 +927,7 @@
 79
 81
 82
+82.Sooka
 824
 83
 84
@@ -951,7 +969,7 @@ ANTV.id
 AXN.HD.id
 AXN.id
 Action Hollywood Movies
-Action Hollywood Movies.sg
+ActionHollywoodMovies.sg
 Adithya
 AjwaTV.id
 AlJazeeraEnglish
@@ -967,6 +985,7 @@ AnimalPlanet.id
 AnimalPlanetHD.in
 Animax
 Animax.id
+Animax.sg
 Aniplus
 Apetito
 Arirang TV
@@ -1060,10 +1079,9 @@ CGTN (中國環球電視網)記錄頻道
 CGTN.id
 CGTNDocumentary
 CGTNDocumentary.id
-CINEMAX (HD).sg
 CNA
-CNA (HD).sg
 CNA.id
+CNA.sg
 CNBCAsia
 CNBCAsia.id
 CNN
@@ -1079,8 +1097,6 @@ CelebritiesTV.id
 CelestialMovies
 CelestialMovies.id
 Cg Hitsnow.ph
-Ch 5
-Ch 8
 ChampionsFight.id
 ChampionsGolf1.id
 ChampionsGolf2.id
@@ -1092,10 +1108,13 @@ ChampionsTV6.id
 Channel 5
 Channel 8
 Channel U
+Channel5.sg
+Channel8.sg
 Chithiram.in
 Cineedge.id
 CinemaWorld.id
 Cinemax.id
+Cinemax.sg
 CinemaxHD.sg
 Citra.Drama.id
 CitraDrama.id
@@ -1147,7 +1166,6 @@ FREQ903
 FREQ918-US
 FREQ938
 FREQ940-US
-FTV.my
 FU350932
 FU614975
 FU793789
@@ -1180,15 +1198,15 @@ GeminiTVHD.in
 Global Trekker
 GlobalTrekker.id
 GustoTV
-HBO Family (HD).sg
-HBO HD.sg
-HBO Hits (HD).sg
-HBO Signature (HD).sg
 HBO.id
+HBO.sg
 HBOFamily.id
+HBOFamily.sg
 HBOFamilyHD.sg
 HBOHits.id
+HBOHits.sg
 HBOSignature.id
+HBOSignature.sg
 HGTV
 HGTV.id
 HISTORY_HIT_CHANNEL
@@ -1225,7 +1243,6 @@ JawaPosTV.id
 JayaMax.in
 JayaTVHD.in
 Johor FM
-JomNgaji
 Jr
 K-Plus
 KBS World.id
@@ -1244,13 +1261,12 @@ Kelantan FM
 KidsTV.id
 KompasTV.id
 LITE
-LIVE 1.sg
-LIVE 2.sg
-LIVE 6.sg
+LIVE1.sg
+LIVE2.sg
+LIVE6.sg
 LOVE_NATURE
 Labuan FM
 Langkawi FM
-LawakSentral
 Lead
 Lifetime
 Lifetime.id
@@ -1303,13 +1319,9 @@ NHKWorldJapan.id
 NHKWorldPremium
 NHKWorldPremium.id
 NOW 70s
-NOW 70s.sg
 NOW 80s
-NOW 80s.sg
-NOW 90s.sg
 NOW 90s00s
 NOW ROCK
-NOW Rock.sg
 Nasional FM
 Negeri FM
 NewsWorld
@@ -1356,9 +1368,9 @@ RCTI.id
 REAL_DISASTER_CHANNEL
 ROCK
 ROCK Action
-ROCK Action (HD).sg
 ROCK ENTERTAINMENT HD.ph
 ROCK Extreme
+ROCKAction.sg
 ROCKXStream
 ROCK綜藝娛樂
 ROMEDY.NOW.in
@@ -1470,6 +1482,9 @@ TVS
 Tap.Edge.ph
 Tawau FM
 Terengganu FM
+ThatS70s.sg
+ThatS80s.sg
+ThatSRock.sg
 Thrill
 Thrill.id
 Trans7.id
@@ -1499,7 +1514,6 @@ XU572810
 XU580950
 XU614863
 XU901100
-YRFMusic
 ZAYAN
 ZBioskop.id
 ZeeAction.in

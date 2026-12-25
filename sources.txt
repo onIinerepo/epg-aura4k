@@ -12,3 +12,6 @@ https://onm.rocket-ott.shop/test/sooka_guide.xml
 https://www.open-epg.com/files/unitedkingdom.xml.gz
 https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz
 https://epgshare01.online/epgshare01/epg_ripper_DUMMY_CHANNELS.xml.gz
+https://epg.pw/xmltv/epg_TW.xml
+https://epg.pw/xmltv/epg_CN.xml
+https://epg.pw/xmltv/epg_HK.xml

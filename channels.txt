@@ -1,6 +1,6 @@
 # Auto-generated dari playlist.m3u
-# Total channel: 1692
-# 1692 tvg-id (deduped)
+# Total channel: 1691
+# 1691 tvg-id (deduped)
 
 0000
 00000
@@ -59,8 +59,6 @@
 311.astro
 322499
 322523
-368323
-368325
 393.astro
 395.astro
 40
@@ -121,17 +119,8 @@
 539759
 539900
 5421f71da6af422839419cb3
-545932
-545933
-545934
-545935
-545936
-545937
-545938
-545940
 545943f1c9f133a519bbac92
 5459795fc9f133a519bc0bef
-548542
 54ff7ba69222cb1c2624c584
 55
 550
@@ -150,14 +139,6 @@
 5812be1c249444e05d09cc50
 5812bfbe4ced4f7b601b12e6
 5873fc21cad696fb37aa9054
-589945
-589946
-589947
-589949
-589950
-589951
-589977
-589998
 58af4c093a41ca9d4ecabe96
 58d947b9e420d8656ee101ab
 58e55b14ad8e9c364d55f717
@@ -1063,8 +1044,21 @@ BuddyStar.id
 Buko.ph
 CBeebies.id
 CCM.id
+CCTV1
 CCTV10
+CCTV11
+CCTV12
+CCTV14
+CCTV15
+CCTV16
+CCTV17
+CCTV2
+CCTV3
+CCTV4
 CCTV4.id
+CCTV5+
+CCTV6
+CCTV8
 CCTV9
 CGTN
 CGTN.id
@@ -1442,6 +1436,7 @@ TVAlhijrah
 TVB Drama
 TVB Jade
 TVB Plus
+TVB 功夫台
 TVB 星河台
 TVB1
 TVBClassic
@@ -1672,9 +1667,13 @@ viva.id
 willowcricket.us
 wipeoutxtra_wipoxt_US
 中國電影頻道
+凤凰中文台
+凤凰资讯台
+千禧經典台
 南国都市4K
 天映經典頻道
 天映頻道新加坡
+娛樂新聞台
 广东体育
 广东珠江
 广州新闻

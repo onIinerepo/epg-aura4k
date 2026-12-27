@@ -1,6 +1,6 @@
 # Auto-generated dari playlist.m3u
-# Total channel: 1691
-# 1691 tvg-id (deduped)
+# Total channel: 1657
+# 1657 tvg-id (deduped)
 
 0000
 00000
@@ -10,8 +10,6 @@
 107
 108
 109
-1104
-1110
 112.astro
 113
 113.astro
@@ -66,10 +64,7 @@
 402
 403
 405
-411
 412
-413
-414
 42
 429764
 45
@@ -106,9 +101,6 @@
 48
 49
 49.Sooka
-492860
-492905
-500524
 50centaction_action_US
 51
 512
@@ -958,7 +950,6 @@ AI FM
 ANTV.id
 AXN.HD.id
 AXN.id
-Action Hollywood Movies
 ActionHollywoodMovies.sg
 Adithya
 AjwaTV.id
@@ -1042,6 +1033,7 @@ Bloomberg.id
 BloombergTV
 BuddyStar.id
 Buko.ph
+CBS.Sports.Network.HD.us2
 CBeebies.id
 CCM.id
 CCTV1
@@ -1151,13 +1143,12 @@ FREQ903
 FREQ918-US
 FREQ938
 FREQ940-US
+FS1.HD.us2
 FU350932
 FU614975
 FU793789
 FU999236
 FW774290
-Fancode1
-Fancode2
 FashionTV
 FashionTV.id
 FilemMantap
@@ -1216,7 +1207,6 @@ ITV1
 Indosiar.id
 InvestigationDiscoveryHD.in
 Isaiaruvi.in
-J.MOVIE.in
 JAZZ
 JMovies.in
 JTV.id
@@ -1232,7 +1222,6 @@ KBS World.id
 KBSWorld
 KCM
 KENYALANG
-KIX
 KIX.HD.ph
 KIX.id
 KLFM
@@ -1265,14 +1254,11 @@ MDTV.id
 MELODY
 MILITARY_HEROES
 MIX
-MN+.HD.in
 MN+.in
 MNCTV.id
-MNX.in
 MNXHD.in
 MODERN_INNOVATIONS_BY_HISTORY
 MODERN_MARVELS
-MOVIES.NOW.in
 MY
 MYSTERIOUS_WORLDS
 MYTHBUSTERS
@@ -1299,6 +1285,7 @@ NEWS.dummy.us
 NHKWorldJapan.id
 NHKWorldPremium
 NHKWorldPremium.id
+NHL.Network.HD.us2
 NOW 70s
 NOW 80s
 NOW 90s00s
@@ -1330,7 +1317,6 @@ PBS_KEN_BURNS
 PBS_NATURE
 PBS_TRAVEL
 PSJTV.id
-PUBLIC.MOVIES.in
 Pahang FM
 Perak FM
 Perlis FM
@@ -1346,12 +1332,9 @@ RAAGA
 RCTI.id
 REAL_DISASTER_CHANNEL
 ROCK
-ROCK Action
 ROCK ENTERTAINMENT HD.ph
-ROCK Extreme
 ROCKAction.sg
 ROCKXStream
-ROMEDY.NOW.in
 ROVR_PETS
 RTHK31
 RTHK33
@@ -1360,8 +1343,6 @@ RTV.id
 RealMadridTV.id
 Red FM
 RetroCrush.us@SD
-Rialto Classic Movies (RCM)
-RockAction.
 RockAction.id
 RockEntertainment.id
 Roll
@@ -1377,7 +1358,6 @@ SPOTV.id
 SPOTV2.id
 STARTALK
 SURIA
-SURYA.MOVIES.in
 Sabah FM
 Sandakan FM
 Sarawak FM
@@ -1391,6 +1371,7 @@ Snap
 SoccerChannel.id
 SonyVizha
 SportDigitalFUSSBALLDE
+Sportsnet+.Dummy.us
 Sportstars.id
 Sportstars2.id
 Sportstars3.id
@@ -1402,7 +1383,6 @@ Stingray190ADS
 Stingray232ADS
 Stingray317ADS
 StudioUniversal.id
-Sukan RTM
 Sukan+
 SunLife
 SunLife.in
@@ -1453,7 +1433,6 @@ Terengganu FM
 ThatS70s.sg
 ThatS80s.sg
 ThatSRock.sg
-Thrill
 Thrill.id
 Trans7.id
 TransTV.id
@@ -1519,14 +1498,11 @@ antiquesroadshow_pbsdc_US
 arewethereyetlgus_rwthytlgus_US
 astropremierleague5
 baywatchlgus_baywhlgus_US
+bbcfirst.uk
 bbctopgear8minother_bbctgsf_US
-beINSports1
 beINSports1.id
-beINSports2
 beINSports2.id
-beINSports3
 beINSports3.id
-beINSports4
 beinsports1en.qa
 beinsports2en.qa
 beinsports3en.qa
@@ -1534,7 +1510,6 @@ boomerang.us
 buzzr_buzzr_US
 c.INDIA
 cartoonnetwork.ca
-cbssportsnetworkusa.us
 coldcasefiles_aeccf_US
 colorvision.do
 comedyplus_amg02042c5eng_US
@@ -1555,21 +1530,19 @@ emerillagassechannel_amg17902c2_us
 estrellagames_estgm_US
 familyjr.ca
 foxsports1.mx
-foxsports1.us
 foxsports2.mx
 foxsports3.mx
 foxweather_foxwt_US
 freemoviesplus_amg02042c1eng_US
-galaxy
 gmt+8
 gotraveler_amg09501c1eng_US
 haunttvus_hntus_US
+hbo.boxing
 heartlandclassic_hrtcl_US
 hersphere_movsf_US
 homefulus_hmflus_US
 iNews.id
 iQIYI
-imcindonesiamoviechannel
 johnnycarson_jhcrn_US
 laugh
 lgworldpupfastuspopup_amg01515c88_us
@@ -1606,7 +1579,6 @@ theasylummoviechannel_tasmc_US
 theconners_thcons_US
 thecountrynetworkus_cinetcnus_US
 thepriceisright_tpirt_US
-thrill
 treehouse.ca
 tribeca_tribe_US
 tudn.mx
@@ -1666,13 +1638,10 @@ us-trublufactual_trublu_1
 viva.id
 willowcricket.us
 wipeoutxtra_wipoxt_US
-中國電影頻道
 凤凰中文台
 凤凰资讯台
 千禧經典台
 南国都市4K
-天映經典頻道
-天映頻道新加坡
 娛樂新聞台
 广东体育
 广东珠江
@@ -1681,11 +1650,8 @@ wipeoutxtra_wipoxt_US
 海峡卫视
 澳視澳門
 澳門綜藝
-澳門蓮花衛視
 澳門衛星
 澳門體育
-粵語片台
-美亞電影台
 龍華偶像台
 龍華卡通台
 龍華戲劇台

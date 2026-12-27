@@ -16,3 +16,4 @@ https://epg.pw/xmltv/epg_TW.xml
 https://epg.pw/xmltv/epg_CN.xml
 https://epg.pw/xmltv/epg_HK.xml
 https://iptv.yang-1989.xyz/epg.xml.gz
+https://epg.pw/xmltv/epg_US.xml

@@ -17,3 +17,7 @@ https://iptv.yang-1989.xyz/epg.xml.gz
 https://epg.pw/xmltv/epg_US.xml
 https://epgshare01.online/epgshare01/epg_ripper_DUMMY_CHANNELS.xml.gz
 https://epgshare01.online/epgshare01/epg_ripper_US2.xml.gz
+https://walpak1.github.io/epg/mewatch.xml
+https://onm.rocket-ott.shop/test/manatv_guide.xml
+https://onm.rocket-ott.shop/test/rtmklik_guide.xml
+https://github.com/v-epg/as-epg/raw/main/astro_epg.xml

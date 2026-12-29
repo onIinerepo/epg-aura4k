@@ -1,6 +1,6 @@
 # Auto-generated dari playlist.m3u
-# Total channel: 1657
-# 1657 tvg-id (deduped)
+# Total channel: 1612
+# 1612 tvg-id (deduped)
 
 0000
 00000
@@ -104,7 +104,6 @@
 50centaction_action_US
 51
 512
-51c75f7bb6f26ba1cd00002f
 52
 521
 53
@@ -121,7 +120,6 @@
 55b179af994403942f3061d6
 55b285cd2665de274553d66f
 56
-56171fafada51f8004c4b40f
 561c5b0dada51f8004c4d855
 561d7d484dc7c8770484914a
 569546031a619b8f07ce6e25
@@ -134,6 +132,7 @@
 58af4c093a41ca9d4ecabe96
 58d947b9e420d8656ee101ab
 58e55b14ad8e9c364d55f717
+592741
 593159
 5a4d3a00ad95e4718ae8d8db
 5a66795ef91fef2c7031c599
@@ -164,16 +163,12 @@
 5ca670f6593a5d78f0e85aed
 5ca671f215a62078d2ec0abf
 5ca672f515a62078d2ec0ad2
-5ca673e0d0bd6c2689c94ce3
-5ca6748a37b88b269472dad9
 5cabdf1437b88b26947346b2
 5cb0cae7a461406ffe3f5213
 5cbf6a868a1bce4a3d52a5e9
 5ce4475cd43850831ca91ce7
 5ce44810b421747ae467b7cd
 5ce5a8954311f992edbe1da2
-5d0c16d686454ead733d08f8
-5d14fb6c84dd37df3b4290c5
 5d14fc31252d35decbc4080b
 5d14fd1a252d35decbc4080c
 5d14fdb8ca91eedee1633117
@@ -914,6 +909,12 @@
 83
 84
 85
+870.astro
+871.astro
+872.astro
+873.astro
+874.astro
+875.astro
 88
 90
 93
@@ -921,12 +922,10 @@
 96
 99951209
 99951229
-99951280
 99991107
 99991253
 99991283
 99991761
-99992126
 99992255
 99992257
 99992272
@@ -937,16 +936,11 @@
 99992286
 99992288
 99992304
-99992510
-99992514
-99992516
 99992520
 99993006
-99993100
 ABCAustralia
 ABCAustralia.id
 AFN.id
-AI FM
 ANTV.id
 AXN.HD.id
 AXN.id
@@ -1012,9 +1006,7 @@ AstroTutorTV
 AstroVaanavil
 AstroVellithirai
 AstroVinmeen
-Asyik FM
 Aura
-BAYU
 BBCEarth
 BBCEntertainment
 BBCNews
@@ -1025,9 +1017,7 @@ BbcEarth.id
 Berita RTM
 BeritaSatu.id
 BernamaTV
-Bintulu FM
 BioskopIndonesia.id
-Biznet Kids
 BlippiandFriends
 Bloomberg.id
 BloombergTV
@@ -1069,7 +1059,6 @@ CURIOSITY_NOW
 CartoonNetwork
 CartoonNetwork.in
 CartoonNetworkHDPlusHindi.in
-Cartoonito.id
 CelebritiesTV.id
 CelestialMovies
 CelestialMovies.id
@@ -1108,6 +1097,7 @@ DAAITV.id
 DINOS_24_7
 DMITV.id
 DW
+DWEnglish
 DWEnglish.id
 Daai TV.id
 DaystarTV.id
@@ -1123,11 +1113,9 @@ DiscoveryKidsHindi.in
 DiscoveryScience.in
 DramaHebat
 DramaHotpot
-DreamWorks.id
 Dreamworks.id
 Dunia.Lain.id
 DuniaLain.id
-ERA
 Entertainment.id
 Euronews.id
 FIFA.tonton
@@ -1156,10 +1144,6 @@ Fitrah
 France24
 France24.id
 FreeMovies
-FunPlanet.id
-GEGAR
-GOLD
-GOXUAN
 GTV.id
 GVTV
 Galaxy.id
@@ -1189,7 +1173,6 @@ HITS Now.id
 HITS.id
 HITSMovies
 HITSNow
-HITZ
 HOME_CRASHER
 HOW_TO
 HOY 資訊台
@@ -1207,43 +1190,33 @@ ITV1
 Indosiar.id
 InvestigationDiscoveryHD.in
 Isaiaruvi.in
-JAZZ
 JMovies.in
 JTV.id
 JakTV.id
 JawaPosTV.id
 JayaMax.in
 JayaTVHD.in
-Johor FM
 JomNgaji
 Jr
 K-Plus
 KBS World.id
 KBSWorld
 KCM
-KENYALANG
 KIX.HD.ph
 KIX.id
-KLFM
 KTV
 KairaliNews.in
 KairaliTV.in
-Kedah FM
-Kelantan FM
 KidsTV.id
 KompasTV.id
-LITE
 LIVE1.sg
 LIVE2.sg
 LIVE6.sg
 LOVE_NATURE
-Labuan FM
-Langkawi FM
 LawakSentral
 Lead
 Lifetime
 Lifetime.id
-Limbang FM
 Local.Dummy.us
 Local.Programming.Dummy.us
 LoveNature
@@ -1251,33 +1224,26 @@ LoveNature.id
 LoveNature4K
 MAGELLANTV_WILDEST
 MDTV.id
-MELODY
 MILITARY_HEROES
-MIX
 MN+.in
 MNCTV.id
 MNXHD.in
 MODERN_INNOVATIONS_BY_HISTORY
 MODERN_MARVELS
-MY
 MYSTERIOUS_WORLDS
 MYTHBUSTERS
 Mangas.fr@SD
 MangoTV
 MazhavilManoramaHD.in
 MegaPix
-Melaka FM
 MentariTV.id
 MetroTV.id
-Minnal FM
-Miri FM
 Moonbug
 Moonbug.id
 Movie.Dummy.us
 MovieSphere LG US_MOVSPLGUS_US
 MoviesNowHD.in
 MuslimTV.id
-Mutiara FM
 MyKidz.id
 MyToonz
 NAT_GEO_SHARKS
@@ -1290,12 +1256,9 @@ NOW 70s
 NOW 80s
 NOW 90s00s
 NOW ROCK
-Nasional FM
-Negeri FM
 NewsWorld
 NickJR.id
 NickJr
-NickJr.id
 Nickelodeon
 Nickelodeon.id
 Now新聞台
@@ -1303,8 +1266,6 @@ NusantaraTV.id
 OKEY
 OM659334
 ONE.HD.id
-OPUS
-OSAI
 OhMyCeria
 Oktolidays.sg
 One.id
@@ -1317,9 +1278,6 @@ PBS_KEN_BURNS
 PBS_NATURE
 PBS_TRAVEL
 PSJTV.id
-Pahang FM
-Perak FM
-Perlis FM
 PetClub
 PhoenixChineseChannel
 PhoenixInfoNews
@@ -1328,10 +1286,8 @@ Pokemon
 PremierLeagueTV.id
 PremierSports
 PublicMovies.in
-RAAGA
 RCTI.id
 REAL_DISASTER_CHANNEL
-ROCK
 ROCK ENTERTAINMENT HD.ph
 ROCKAction.sg
 ROCKXStream
@@ -1341,14 +1297,12 @@ RTHK33
 RTM World.rtm
 RTV.id
 RealMadridTV.id
-Red FM
 RetroCrush.us@SD
 RockAction.id
 RockEntertainment.id
 Roll
 RomedyNow.in
 SCTV.id
-SINAR
 SONY.MAX.sg
 SONY_ONE_SHARK_TANK
 SPACE_BEYOND
@@ -1357,14 +1311,8 @@ SPLCH02.sg
 SPOTV.id
 SPOTV2.id
 STARTALK
-SURIA
-Sabah FM
-Sandakan FM
-Sarawak FM
 Science is Amazing
-Selangor FM
 ShemarooTV.in
-Sibu FM
 SinpoTV.id
 Sirippoli.in
 Snap
@@ -1376,7 +1324,6 @@ Sportstars.id
 Sportstars2.id
 Sportstars3.id
 Sportstars4.id
-Sri Aman FM
 StarVijay
 Stingray134ADS
 Stingray190ADS
@@ -1406,7 +1353,6 @@ TNTSports4.uk
 TRACE Sport Stars
 TRACE Urban
 TRAVEL_AND_ADVENTURE
-TRAXX
 TRUE_HISTORY
 TV1
 TV2
@@ -1428,8 +1374,6 @@ TVBXingHe
 TVRI.id
 TVS
 Tap.Edge.ph
-Tawau FM
-Terengganu FM
 ThatS70s.sg
 ThatS80s.sg
 ThatSRock.sg
@@ -1442,15 +1386,12 @@ UPandaTV
 US: DISNEY JR EAST
 Uniques.id
 UnsolvedMysteries.us@US
-VFM
 Vasantham
 VendharTV.in
 VisionPrime.id
 ViuTV
 ViuTVsix
 W-Sport
-WAI FM
-Wai FM
 WarnerTV.id
 WeDoTMovies
 WeDoTVAmor
@@ -1466,7 +1407,6 @@ XU580950
 XU614863
 XU901100
 YRFMusic
-ZAYAN
 ZBioskop.id
 ZeeAction.in
 ZeeAnmolCinema.in
@@ -1496,7 +1436,26 @@ angermanagement_lgnvbp_US
 animax
 antiquesroadshow_pbsdc_US
 arewethereyetlgus_rwthytlgus_US
-astropremierleague5
+astro14
+astro15
+astro16
+astro17
+astro18
+astro19
+astro20
+astro21
+astro22
+astro23
+astro24
+astro26
+astro27
+astro28
+astro29
+astro292
+astro293
+astro30
+astro31
+astro32
 baywatchlgus_baywhlgus_US
 bbcfirst.uk
 bbctopgear8minother_bbctgsf_US
@@ -1508,7 +1467,6 @@ beinsports2en.qa
 beinsports3en.qa
 boomerang.us
 buzzr_buzzr_US
-c.INDIA
 cartoonnetwork.ca
 coldcasefiles_aeccf_US
 colorvision.do
@@ -1528,7 +1486,6 @@ ebonytvtubi_mvsbk_US
 electricnoweng_eleno_US
 emerillagassechannel_amg17902c2_us
 estrellagames_estgm_US
-familyjr.ca
 foxsports1.mx
 foxsports2.mx
 foxsports3.mx
@@ -1544,7 +1501,6 @@ homefulus_hmflus_US
 iNews.id
 iQIYI
 johnnycarson_jhcrn_US
-laugh
 lgworldpupfastuspopup_amg01515c88_us
 livepdpresents_lpdpr_US
 mOji.id
@@ -1561,7 +1517,6 @@ nickelodeon.ca
 nickjr.us
 nicktoons.us
 otspr_otspr_US
-pbsretro_pbsrt_US
 plex.tv.F1.Channel.plex
 plex.tv.MotoGP.Channel.plex
 powernation_powna_US

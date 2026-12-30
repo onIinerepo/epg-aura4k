@@ -909,12 +909,6 @@
 83
 84
 85
-870.astro
-871.astro
-872.astro
-873.astro
-874.astro
-875.astro
 88
 90
 93
@@ -941,7 +935,9 @@
 ABCAustralia
 ABCAustralia.id
 AFN.id
+AIFM
 ANTV.id
+ASYIKFM
 AXN.HD.id
 AXN.id
 ActionHollywoodMovies.sg
@@ -1225,6 +1221,7 @@ LoveNature4K
 MAGELLANTV_WILDEST
 MDTV.id
 MILITARY_HEROES
+MINNALFM
 MN+.in
 MNCTV.id
 MNXHD.in
@@ -1246,6 +1243,7 @@ MoviesNowHD.in
 MuslimTV.id
 MyKidz.id
 MyToonz
+NASFM
 NAT_GEO_SHARKS
 NEWS.dummy.us
 NHKWorldJapan.id
@@ -1353,6 +1351,7 @@ TNTSports4.uk
 TRACE Sport Stars
 TRACE Urban
 TRAVEL_AND_ADVENTURE
+TRAXXFM
 TRUE_HISTORY
 TV1
 TV2
@@ -1386,12 +1385,14 @@ UPandaTV
 US: DISNEY JR EAST
 Uniques.id
 UnsolvedMysteries.us@US
+VFM
 Vasantham
 VendharTV.in
 VisionPrime.id
 ViuTV
 ViuTVsix
 W-Sport
+WAIFM
 WarnerTV.id
 WeDoTMovies
 WeDoTVAmor
@@ -1407,6 +1408,7 @@ XU580950
 XU614863
 XU901100
 YRFMusic
+ZAYAN
 ZBioskop.id
 ZeeAction.in
 ZeeAnmolCinema.in
@@ -1450,8 +1452,6 @@ astro24
 astro26
 astro27
 astro28
-astro29
-astro292
 astro293
 astro30
 astro31

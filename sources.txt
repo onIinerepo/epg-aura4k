@@ -22,3 +22,4 @@ https://onm.rocket-ott.shop/test/manatv_guide.xml
 https://onm.rocket-ott.shop/test/rtmklik_guide.xml
 https://github.com/v-epg/as-epg/raw/main/astro_epg.xml
 https://github.com/v-epg/as-epg/raw/main/astro_epg.xml
+https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz

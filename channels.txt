@@ -1,6 +1,6 @@
 # Auto-generated dari playlist.m3u
-# Total channel: 1612
-# 1612 tvg-id (deduped)
+# Total channel: 1617
+# 1617 tvg-id (deduped)
 
 0000
 00000
@@ -120,11 +120,13 @@
 55b179af994403942f3061d6
 55b285cd2665de274553d66f
 56
+56171fafada51f8004c4b40f
 561c5b0dada51f8004c4d855
 561d7d484dc7c8770484914a
 569546031a619b8f07ce6e25
 580e87ff497c73ba2f321dd3
 5812b3a4249444e05d09cc46
+5812b7d3249444e05d09cc49
 5812bcc8237a6ff45d16c407
 5812be1c249444e05d09cc50
 5812bfbe4ced4f7b601b12e6
@@ -188,6 +190,7 @@
 5d8bf0b06d2d855ee15115e3
 5d93b635b43dd1a399b39eee
 5d9ccd538661290009ecbdb7
+5da0c85bd2c9c10009370984
 5da0d75e84830900098a1ea0
 5da0d83f66c9700009b96d0e
 5dae084727c8af0009fe40a4
@@ -267,6 +270,8 @@
 60f760bbdf090700075d7bfe
 60f85644a9493e0007a1f035
 60f86f539f03cd00070c503a
+60faf9ddfcc1f200070a5932
+60fb01a24795a6000762fe83
 60fb040d4795a6000762fe8f
 60fb299b79498900070b29e0
 612.unifi
@@ -357,6 +362,7 @@
 636adc255bcf470007d6e0e2
 636c2b3c55d2e700074105c4
 637413d8531e0c0007442d6d
+637e55347427a40007fac703
 638e10de75c3a30007092693
 638e11951177840007fdd6b2
 63934c218ef524000757b122
@@ -771,6 +777,7 @@
 654933ac986ad20008a1f406
 654933e253fc970008390114
 6549341853fc9700083901ac
+65652f7fc0fc88000883537a
 65653817c917a5000844bc30
 656538f8954b020008d389db
 6565413e4261ca0008215320
@@ -802,6 +809,7 @@
 6675c713fc3a46000863dde7
 6675c742ca74680008566b88
 667f2c7b22acab0008b7072b
+667f393836a2f90008fd17c0
 66a105f4a79dea0008aa5e0f
 66a106c8a79dea0008aa5ef3
 66a7f0a78561260008c177f2
@@ -825,12 +833,13 @@
 674f735a2fb8a100087bf253
 677d672ef090ab00085b8e9b
 677d9adfa9a51b0008497fa0
-677f927554f43dad4b3258aa
 677f929054f43dad4b325c1c
 67817323dd7846fe546940dd
 67882c1c7b11714b795c2008
 6793ea255225b515b4ba91a7
+6793eaa4bc03978b9bc63db1
 67c62ac2095aea2ec805eb34
+67c63b90a20c0399a381b816
 67d07b7b798df95b8e9484b5
 68
 681b196b896dcc617f8558fe
@@ -878,13 +887,13 @@
 69d7ebff029c431826bd328e
 69eaa34817801c84fca05d94
 69fa3faab9c0f0d444e64de3
-69fa471bc2b638404ffa91bf
 6a28827ef4a627f3b07df1ea
 6a2b0d669465b98649cd0ba1
 6a2b0e66c2b638404f0a4ffb
 6a2b0eab9465b98649cd0d2f
 6a2b0edf201df02a8bfea30a
 6a2b0f2509705ebdf781231d
+6a3c5fa46276c42ac6726b27
 701
 701.astro
 702.astro
@@ -952,6 +961,7 @@ Amazon.US.BBCAmerica
 Amazon.US.IFC
 Amazon.US.MiramaxMovieChannel
 AmritaTV.in
+Animal.Planet.HD.us2
 AnimalPlanet.id
 AnimalPlanetHD.in
 Animax
@@ -1003,11 +1013,11 @@ AstroVaanavil
 AstroVellithirai
 AstroVinmeen
 Aura
+BBC.Dinos.24/7.us2
 BBCEarth
 BBCEntertainment
 BBCNews
 BBCWorldNews.id
-BBC_EARTH
 BTV.id
 BbcEarth.id
 Berita RTM
@@ -1017,6 +1027,7 @@ BioskopIndonesia.id
 BlippiandFriends
 Bloomberg.id
 BloombergTV
+Boomerang.us2
 BuddyStar.id
 Buko.ph
 CBS.Sports.Network.HD.us2
@@ -1049,9 +1060,7 @@ CNBCAsia
 CNBCAsia.id
 CNN
 CNNIndonesia.id
-COMBAT_WAR_CHANNEL
 CTIAsia
-CURIOSITY_NOW
 CartoonNetwork
 CartoonNetwork.in
 CartoonNetworkHDPlusHindi.in
@@ -1090,7 +1099,6 @@ Crime.Investigation.ph
 CrimeInvestigation
 CrimeInvestigation.id
 DAAITV.id
-DINOS_24_7
 DMITV.id
 DW
 DWEnglish
@@ -1107,6 +1115,10 @@ DiscoveryChannel.id
 DiscoveryHDHindi.in
 DiscoveryKidsHindi.in
 DiscoveryScience.in
+Disney.Channel.HD.us2
+Disney.Junior.HD.(Pacific).us2
+Disney.Junior.HD.us2
+Disney.XD.HD.us2
 DramaHebat
 DramaHotpot
 Dreamworks.id
@@ -1129,10 +1141,8 @@ FREQ938
 FREQ940-US
 FS1.HD.us2
 FU350932
-FU614975
 FU793789
 FU999236
-FW774290
 FashionTV
 FashionTV.id
 FilemMantap
@@ -1163,14 +1173,11 @@ HBOSignature.id
 HBOSignature.sg
 HGTV
 HGTV.id
-HISTORY_HIT_CHANNEL
-HISTORY_UNTOLD
 HITS Now.id
 HITS.id
 HITSMovies
 HITSNow
 HOME_CRASHER
-HOW_TO
 HOY 資訊台
 HipHipHoree!.id
 History
@@ -1203,12 +1210,12 @@ KIX.id
 KTV
 KairaliNews.in
 KairaliTV.in
+Kids.TV.HD.id
 KidsTV.id
 KompasTV.id
 LIVE1.sg
 LIVE2.sg
 LIVE6.sg
-LOVE_NATURE
 LawakSentral
 Lead
 Lifetime
@@ -1218,17 +1225,11 @@ Local.Programming.Dummy.us
 LoveNature
 LoveNature.id
 LoveNature4K
-MAGELLANTV_WILDEST
 MDTV.id
-MILITARY_HEROES
 MINNALFM
 MN+.in
 MNCTV.id
 MNXHD.in
-MODERN_INNOVATIONS_BY_HISTORY
-MODERN_MARVELS
-MYSTERIOUS_WORLDS
-MYTHBUSTERS
 Mangas.fr@SD
 MangoTV
 MazhavilManoramaHD.in
@@ -1255,10 +1256,12 @@ NOW 80s
 NOW 90s00s
 NOW ROCK
 NewsWorld
+Nick.Jr.HD.us2
 NickJR.id
 NickJr
 Nickelodeon
 Nickelodeon.id
+Nicktoons.us2
 Now新聞台
 NusantaraTV.id
 OKEY
@@ -1271,10 +1274,7 @@ Originals.id
 OutdoorChannel.id
 PBO.ph
 PBS_DOCUMENTARIES
-PBS_GENEALOGY
 PBS_KEN_BURNS
-PBS_NATURE
-PBS_TRAVEL
 PSJTV.id
 PetClub
 PhoenixChineseChannel
@@ -1285,7 +1285,6 @@ PremierLeagueTV.id
 PremierSports
 PublicMovies.in
 RCTI.id
-REAL_DISASTER_CHANNEL
 ROCK ENTERTAINMENT HD.ph
 ROCKAction.sg
 ROCKXStream
@@ -1303,12 +1302,10 @@ RomedyNow.in
 SCTV.id
 SONY.MAX.sg
 SONY_ONE_SHARK_TANK
-SPACE_BEYOND
 SPLCH01.sg
 SPLCH02.sg
 SPOTV.id
 SPOTV2.id
-STARTALK
 Science is Amazing
 ShemarooTV.in
 SinpoTV.id
@@ -1341,7 +1338,6 @@ SuryaComedy.in
 SuryaMovies.in
 TASTEMADE
 TG Junior.sg
-THE_JACK_HANNA_CHANNEL
 TLC
 TLC.id
 TNTSports1.uk
@@ -1352,7 +1348,6 @@ TRACE Sport Stars
 TRACE Urban
 TRAVEL_AND_ADVENTURE
 TRAXXFM
-TRUE_HISTORY
 TV1
 TV2
 TV5MondeAsie.id
@@ -1373,18 +1368,18 @@ TVBXingHe
 TVRI.id
 TVS
 Tap.Edge.ph
+Teen.Nick.us2
 ThatS70s.sg
 ThatS80s.sg
 ThatSRock.sg
+The.Jack.Hanna.Channel.us2
 Thrill.id
 Trans7.id
 TransTV.id
 Travel&Taste
 TravelandTaste
 UPandaTV
-US: DISNEY JR EAST
 Uniques.id
-UnsolvedMysteries.us@US
 VFM
 Vasantham
 VendharTV.in
@@ -1398,15 +1393,9 @@ WeDoTMovies
 WeDoTVAmor
 WeDoTVBigStories
 WeDoTVSports
-XU054446
-XU132409
+Wild.Earth.in
 XU156802
-XU166165
-XU380235
 XU572810
-XU580950
-XU614863
-XU901100
 YRFMusic
 ZAYAN
 ZBioskop.id
@@ -1465,7 +1454,6 @@ beINSports3.id
 beinsports1en.qa
 beinsports2en.qa
 beinsports3en.qa
-boomerang.us
 buzzr_buzzr_US
 cartoonnetwork.ca
 coldcasefiles_aeccf_US
@@ -1476,9 +1464,7 @@ cookscountrychannel_ccch_US
 curiositynow_curfast_US
 declassified_histim_US
 dinos_dinos_US
-discoverychannel.us
 discoveryfamilia.us
-disneychannel.us
 disneyjunior.us
 disneyxd.ca
 dornod_dornodlgus_US
@@ -1514,11 +1500,32 @@ nashbridges_nbdgs_US
 nbatv.us
 newsmax_nwsmx_US
 nickelodeon.ca
-nickjr.us
-nicktoons.us
 otspr_otspr_US
+plex.tv.BBC.Earth.plex
+plex.tv.Combat.War.Channel.plex
+plex.tv.Curiosity.NOW.plex
 plex.tv.F1.Channel.plex
+plex.tv.FilmRise.Anime.plex
+plex.tv.History.Hit.plex
+plex.tv.How.To.plex
+plex.tv.Love.Nature.plex
+plex.tv.MagellanTV.Wildest.plex
+plex.tv.Mayday:.Air.Disaster.plex
+plex.tv.Military.Heroes.Presented.By.History.plex
+plex.tv.Modern.Innovations.by.History.plex
+plex.tv.Modern.Marvels.by.History.plex
 plex.tv.MotoGP.Channel.plex
+plex.tv.Mysterious.Worlds.plex
+plex.tv.MythBusters.plex
+plex.tv.PBS.Genealogy.plex
+plex.tv.PBS.Nature.plex
+plex.tv.PBS.Travel.plex
+plex.tv.Sonic.The.Hedgehog.plex
+plex.tv.Space.&amp;.Beyond.plex
+plex.tv.Startalk.TV.plex
+plex.tv.True.History.plex
+plex.tv.Unsolved.Mysteries.plex
+plex.tv.Untold.Stories.of.the.ER.plex
 powernation_powna_US
 premiersports1.uk
 premiersports2.uk
@@ -1526,7 +1533,6 @@ reuters_reuters_US
 shoutmovies_stmvs_US
 sonymax
 sunneoaustralia.in
-teennick.us
 telemicro.do
 tennischannel.us
 tennischannel2.us
@@ -1573,7 +1579,6 @@ us-gsn_gameshowchannnel_1
 us-ion_ion_plus_1
 us-janson_supersimplesongs_1
 us-janson_todayshomeowner_1
-us-jansonmedia_kidstv_1
 us-jukin_failarmy_1
 us-jukin_homefamilyhandyman_1
 us-jukin_peopleareawesome_international_4

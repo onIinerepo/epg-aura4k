@@ -1,13 +1,15 @@
 # Auto-generated dari playlist.m3u
-# Total channel: 1617
-# 1617 tvg-id (deduped)
+# Total channel: 1623
+# 1623 tvg-id (deduped)
 
 0000
 00000
 103
 104.astro
 105.astro
+10634
 107
+10781
 108
 109
 112.astro
@@ -21,6 +23,7 @@
 128
 141
 214.astro
+219100
 221.astro
 222.astro
 235
@@ -61,12 +64,18 @@
 395.astro
 40
 401
+401577
 402
 403
 405
 412
+415584
+415585
+415586
 42
 429764
+438445
+443147
 45
 451
 453
@@ -77,11 +86,14 @@
 464815
 464850
 464869
+464912
 464917
 464921
+464937
 464953
 464960
 464965
+465010
 465025
 465032
 465035
@@ -90,11 +102,16 @@
 465138
 465147
 465158
+465174
+465214
+465248
 465261
 465279
 465284
 465302
+465348
 465375
+470340
 472
 473
 474
@@ -106,6 +123,7 @@
 512
 52
 521
+524066
 53
 539759
 539900
@@ -134,6 +152,7 @@
 58af4c093a41ca9d4ecabe96
 58d947b9e420d8656ee101ab
 58e55b14ad8e9c364d55f717
+591832
 592741
 593159
 5a4d3a00ad95e4718ae8d8db
@@ -297,6 +316,7 @@
 623a1b5188ecdc0007c9ef5a
 623b92a2ccefed0007b1db48
 623b93628e6ded0007337d4d
+6254
 6267352efcf21c0007c76642
 627d355aa95efd00077afcc7
 6283d51144ad8f0007fa382d
@@ -1030,7 +1050,6 @@ BloombergTV
 Boomerang.us2
 BuddyStar.id
 Buko.ph
-CBS.Sports.Network.HD.us2
 CBeebies.id
 CCM.id
 CCTV1
@@ -1139,7 +1158,6 @@ FREQ903
 FREQ918-US
 FREQ938
 FREQ940-US
-FS1.HD.us2
 FU350932
 FU793789
 FU999236
@@ -1250,7 +1268,6 @@ NEWS.dummy.us
 NHKWorldJapan.id
 NHKWorldPremium
 NHKWorldPremium.id
-NHL.Network.HD.us2
 NOW 70s
 NOW 80s
 NOW 90s00s
@@ -1451,13 +1468,9 @@ bbctopgear8minother_bbctgsf_US
 beINSports1.id
 beINSports2.id
 beINSports3.id
-beinsports1en.qa
-beinsports2en.qa
-beinsports3en.qa
 buzzr_buzzr_US
 cartoonnetwork.ca
 coldcasefiles_aeccf_US
-colorvision.do
 comedyplus_amg02042c5eng_US
 confessbynosey_conbn_US
 cookscountrychannel_ccch_US
@@ -1472,9 +1485,6 @@ ebonytvtubi_mvsbk_US
 electricnoweng_eleno_US
 emerillagassechannel_amg17902c2_us
 estrellagames_estgm_US
-foxsports1.mx
-foxsports2.mx
-foxsports3.mx
 foxweather_foxwt_US
 freemoviesplus_amg02042c1eng_US
 gmt+8
@@ -1497,7 +1507,6 @@ mjh-three-plus1
 mst3k_mst3k_US
 mytimemovienetworkus_mytimea_US
 nashbridges_nbdgs_US
-nbatv.us
 newsmax_nwsmx_US
 nickelodeon.ca
 otspr_otspr_US
@@ -1527,7 +1536,6 @@ plex.tv.True.History.plex
 plex.tv.Unsolved.Mysteries.plex
 plex.tv.Untold.Stories.of.the.ER.plex
 powernation_powna_US
-premiersports1.uk
 premiersports2.uk
 reuters_reuters_US
 shoutmovies_stmvs_US
@@ -1542,7 +1550,6 @@ thecountrynetworkus_cinetcnus_US
 thepriceisright_tpirt_US
 treehouse.ca
 tribeca_tribe_US
-tudn.mx
 tvN
 tvN.id
 tvNMovies
@@ -1596,7 +1603,6 @@ us-scripps_laffmore_1
 us-scripps_newsy_3
 us-trublufactual_trublu_1
 viva.id
-willowcricket.us
 wipeoutxtra_wipoxt_US
 凤凰中文台
 凤凰资讯台

@@ -1,6 +1,6 @@
 # Auto-generated dari playlist.m3u
-# Total channel: 1623
-# 1623 tvg-id (deduped)
+# Total channel: 1646
+# 1646 tvg-id (deduped)
 
 0000
 00000
@@ -60,6 +60,9 @@
 311.astro
 322499
 322523
+3357
+3386
+392313
 393.astro
 395.astro
 40
@@ -68,11 +71,14 @@
 402
 403
 405
+410453
 412
+413189
 415584
 415585
 415586
 42
+422903
 429764
 438445
 443147
@@ -83,6 +89,7 @@
 461
 464745
 464775
+464807
 464815
 464850
 464869
@@ -101,28 +108,42 @@
 465104
 465138
 465147
+465152
 465158
 465174
 465214
 465248
+465251
 465261
 465279
 465284
 465302
+465320
 465348
 465375
+470309
 470340
+470370
+470390
+470398
+470446
+470550
+470669
 472
 473
 474
 48
 49
 49.Sooka
+492908
 50centaction_action_US
 51
 512
 52
 521
+523269
+523271
+523293
 524066
 53
 539759
@@ -139,15 +160,20 @@
 55b285cd2665de274553d66f
 56
 56171fafada51f8004c4b40f
+561858
 561c5b0dada51f8004c4d855
 561d7d484dc7c8770484914a
 569546031a619b8f07ce6e25
+577330
+577378
+577413
 580e87ff497c73ba2f321dd3
 5812b3a4249444e05d09cc46
 5812b7d3249444e05d09cc49
 5812bcc8237a6ff45d16c407
 5812be1c249444e05d09cc50
 5812bfbe4ced4f7b601b12e6
+583732
 5873fc21cad696fb37aa9054
 58af4c093a41ca9d4ecabe96
 58d947b9e420d8656ee101ab
@@ -317,6 +343,7 @@
 623b92a2ccefed0007b1db48
 623b93628e6ded0007337d4d
 6254
+6263
 6267352efcf21c0007c76642
 627d355aa95efd00077afcc7
 6283d51144ad8f0007fa382d
@@ -902,6 +929,7 @@
 691d1200c2185a44642f5e7c
 69699ae5d301d54fb3dc1499
 698384cb7230043f21f4a3f4
+6987
 69d6c7befde57cd5ba0160c3
 69d7ebb726eeec84158e28cb
 69d7ebff029c431826bd328e
@@ -928,7 +956,10 @@
 711
 714.astro
 72
+7401
 76
+76619
+76744
 77
 78
 79
@@ -1251,7 +1282,6 @@ MNXHD.in
 Mangas.fr@SD
 MangoTV
 MazhavilManoramaHD.in
-MegaPix
 MentariTV.id
 MetroTV.id
 Moonbug
@@ -1463,13 +1493,11 @@ astro30
 astro31
 astro32
 baywatchlgus_baywhlgus_US
-bbcfirst.uk
 bbctopgear8minother_bbctgsf_US
 beINSports1.id
 beINSports2.id
 beINSports3.id
 buzzr_buzzr_US
-cartoonnetwork.ca
 coldcasefiles_aeccf_US
 comedyplus_amg02042c5eng_US
 confessbynosey_conbn_US
@@ -1477,9 +1505,6 @@ cookscountrychannel_ccch_US
 curiositynow_curfast_US
 declassified_histim_US
 dinos_dinos_US
-discoveryfamilia.us
-disneyjunior.us
-disneyxd.ca
 dornod_dornodlgus_US
 ebonytvtubi_mvsbk_US
 electricnoweng_eleno_US
@@ -1508,7 +1533,6 @@ mst3k_mst3k_US
 mytimemovienetworkus_mytimea_US
 nashbridges_nbdgs_US
 newsmax_nwsmx_US
-nickelodeon.ca
 otspr_otspr_US
 plex.tv.BBC.Earth.plex
 plex.tv.Combat.War.Channel.plex
@@ -1548,7 +1572,6 @@ theasylummoviechannel_tasmc_US
 theconners_thcons_US
 thecountrynetworkus_cinetcnus_US
 thepriceisright_tpirt_US
-treehouse.ca
 tribeca_tribe_US
 tvN
 tvN.id
